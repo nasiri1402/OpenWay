@@ -1,9 +1,11 @@
-"""Offline apartment index from an OSM extract. Do not index individual houses."""
-
+import collections
+import json
+import sys
 from pathlib import Path
-import json, sys, osmium, collections
-from shapely.geometry import shape, Point
+
+import osmium
 from shapely import prepare
+from shapely.geometry import Point, shape
 
 areas = {k: shape(v) for k, v in json.load(open("districts.json")).items()}
 for g in areas.values():

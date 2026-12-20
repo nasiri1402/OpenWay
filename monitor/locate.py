@@ -1,11 +1,12 @@
-"""Decide if the original public post can support an approximate pin."""
-
-import re, json, csv
-from functools import lru_cache
+import csv
+import json
+import re
 from collections import defaultdict
-from core import ROOT, TARGETS, norm, position, gate, locks, barrier, parking
-from shapely.geometry import shape, Point
+from functools import lru_cache
+
+from core import ROOT, TARGETS, norm, position
 from shapely import prepare
+from shapely.geometry import Point, shape
 
 AREAS = {k: shape(v) for k, v in json.load(open(ROOT / "districts.json")).items()}
 for g in AREAS.values():
@@ -102,6 +103,7 @@ def address(s):
         ):
             continue
         matches[w] = (a, b, f"{st}, {n}", w)
+    # Одноимённые улицы встречаются в разных районах. Не угадываем между двумя домами.
     if len(matches) == 1:
         return next(iter(matches.values()))
 

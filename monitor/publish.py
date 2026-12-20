@@ -1,7 +1,12 @@
-"""Export an allowlisted, anonymous map layer at the daily cutoff. Never export post text."""
+import json
+import math
+import os
+import re
+from datetime import datetime
+from pathlib import Path
 
-from core import *
-from locate import district, NAMES
+from core import BASE, START, TARGETS, TZ, atomic, nearby, ts
+from locate import NAMES, district
 
 DIRECTORY = Path(os.getenv("OW_EXPORT", "/var/lib/openway-delivery"))
 
@@ -17,6 +22,7 @@ def sync(c, end):
         (max(int(START.timestamp()), end - 86400 * 7), end),
     ).fetchall()
     added = 0
+    # После снятия точки её номер не должен перейти к другому адресу.
     number = max(
         [int(b["map_number"] or 0) for b in BASE]
         + [c.execute("select coalesce(max(num),0) from published").fetchone()[0]]

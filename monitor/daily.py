@@ -1,10 +1,9 @@
-"""Daily private summary. Report cutoff is a local 08:00 even after downtime."""
+import re
+import sys
+from collections import Counter, defaultdict
+from datetime import datetime, timedelta
 
-from core import *
-from collections import defaultdict, Counter
-import sys, csv
-
-PUBLIC = Path(os.getenv("OW_EXPORT", "/var/lib/openway-delivery"))
+from core import BASE, DATA, START, TARGETS, TZ, atomic, db, nearby, stamp, ts
 
 
 def period(now, preview=False):
@@ -28,6 +27,7 @@ def summary(c, start, end, trial, now):
             (lo, hi),
         )
     )
+    # У каждого кадра Telegram свой номер, хотя на карте альбом даёт одну точку.
     groups = defaultdict(list)
     for r in rows:
         groups[r["name"], r["bundle"]].append(r)
@@ -131,7 +131,6 @@ def summary(c, start, end, trial, now):
     out += [
         "",
         "## Контроль полноты",
-        "Для демонстрации используются только открытые источники.",
         "Реестр сравнения содержит "
         + str(len(BASE))
         + " записей. Похожий адрес и близкие метки требуют ручной сверки. Проверка права на землю и публикация на карте выполняются отдельно.",
@@ -156,7 +155,7 @@ def main():
     c = db()
     folder = DATA / "reports"
     folder.mkdir(mode=0o700, exist_ok=True)
-    # Backfill any missed days after an outage while the last week's posts are available.
+    # После перерыва восстанавливаем пропущенные отчёты за последнюю неделю.
     if not preview:
         latest = sorted(folder.glob("20??-??-??.md"))
         last = (
@@ -185,7 +184,6 @@ def main():
         folder / ("preview.md" if preview else end.strftime("%Y-%m-%d") + ".md"),
         content,
     )
-    # Only the sanitised GeoJSON is web-accessible. Keep reports in the private service directory.
     if not preview:
         c.execute(
             "delete from signals where not exists (select 1 from posts p where p.name=signals.name and p.mid=signals.mid)"
