@@ -1,15 +1,26 @@
-"""Isolated service tests. No network or production database."""
-
+import json
+import os
+from datetime import datetime as RealTime
+from datetime import timedelta
+from io import BytesIO
+from pathlib import Path
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
-from datetime import timedelta
-import os
 
+from PIL import Image, ImageDraw, ImageFont
+from telethon.tl.types import PeerChannel
+
+# При импорте core выбирает пути к базе и журналу. Сразу направляем их во временную папку.
 sandbox = TemporaryDirectory()
-from pathlib import Path
-
 os.environ["OW_DATA"] = os.environ["OW_EXPORT"] = sandbox.name
-import core, daily, listen, locate, json, shutil
+
+import core
+import daily
+import listen
+import locate
+import publish
+from core import TZ, classify, datetime, db
+from ocr import work
 
 locate.HOUSES = Path(sandbox.name) / "houses.json"
 locate.HOUSES.write_text(
@@ -20,11 +31,6 @@ locate.HOUSES.write_text(
         ]
     )
 )
-from telethon.tl.types import PeerChannel
-from PIL import Image, ImageDraw, ImageFont
-from io import BytesIO
-from ocr import work
-from core import datetime, TZ, db, classify
 
 assert all(
     not classify(x)[0]
@@ -122,8 +128,6 @@ print(
     "OK: reporting window, privacy, edits, duplicates, albums, queue, triage, coordinates, language checks"
 )
 
-import publish
-
 assert locate.address("Юнусабад, 13-й квартал, дом 35")[3] == 100772773
 assert not locate.address("Юнусабад, 13-й квартал, дома 35 и 47")
 assert not locate.address("Чиланзар, дом 7")
@@ -187,11 +191,7 @@ assert not json.loads((Path(sandbox.name) / "new.geojson").read_text())["feature
 print(
     "OK: public feed, location, address, no false pins, source edits, private/public separation"
 )
-# Reproduce tomorrow's first scan without changing host time or real data.
-import sys
-from contextlib import redirect_stdout
-from io import StringIO
-from datetime import datetime as RealTime
+# Первая сводка охватывает восемь часов. Следующая уже охватывает полные сутки.
 
 
 class Morning(RealTime):
