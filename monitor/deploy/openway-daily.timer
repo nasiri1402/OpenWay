@@ -1,0 +1,10 @@
+[Unit]
+Description=OpenWay morning report at 08:00 Tashkent
+[Timer]
+OnCalendar=*-*-* 08:00:00 Asia/Tashkent
+AccuracySec=1s
+Persistent=true
+RandomizedDelaySec=0
+Unit=openway-daily.service
+[Install]
+WantedBy=timers.target

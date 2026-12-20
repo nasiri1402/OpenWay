@@ -1,0 +1,339 @@
+[
+  {
+    "id": "OW-01-001",
+    "map_number": 1,
+    "map_lat": 41.37327,
+    "map_lon": 69.27844,
+    "links": []
+  },
+  {
+    "id": "OW-01-005",
+    "map_number": 2,
+    "map_lat": 41.372125,
+    "map_lon": 69.299566,
+    "links": []
+  },
+  {
+    "id": "OW-01-013",
+    "map_number": 3,
+    "map_lat": 41.3685481,
+    "map_lon": 69.260734,
+    "links": [
+      [
+        "myunusabad",
+        27093
+      ]
+    ]
+  },
+  {
+    "id": "OW-01-014",
+    "map_number": 4,
+    "map_lat": 41.368165,
+    "map_lon": 69.2876628,
+    "links": [
+      [
+        "myunusabad",
+        34396
+      ]
+    ]
+  },
+  {
+    "id": "OW-01-038",
+    "map_number": 5,
+    "map_lat": 41.3265139,
+    "map_lon": 69.2903716,
+    "links": [
+      [
+        "myunusabad",
+        30167
+      ]
+    ]
+  },
+  {
+    "id": "OW-01-039",
+    "map_number": 6,
+    "map_lat": 41.3713686,
+    "map_lon": 69.2872502,
+    "links": [
+      [
+        "myunusabad",
+        8277
+      ]
+    ]
+  },
+  {
+    "id": "OW-01-049",
+    "map_number": 7,
+    "map_lat": 41.361236,
+    "map_lon": 69.2945408,
+    "links": [
+      [
+        "myunusabad",
+        9565
+      ]
+    ]
+  },
+  {
+    "id": "OW-01-053",
+    "map_number": 8,
+    "map_lat": 41.3690191,
+    "map_lon": 69.2845413,
+    "links": [
+      [
+        "myunusabad",
+        3052
+      ]
+    ]
+  },
+  {
+    "id": "OW-01-054",
+    "map_number": 9,
+    "map_lat": 41.31941,
+    "map_lon": 69.286988,
+    "links": [
+      [
+        "myunusabad",
+        29468
+      ]
+    ]
+  },
+  {
+    "id": "OW-01-055",
+    "map_number": 10,
+    "map_lat": 41.366561,
+    "map_lon": 69.277988,
+    "links": [
+      [
+        "myunusabad",
+        9289
+      ]
+    ]
+  },
+  {
+    "id": "OW-08-001",
+    "map_number": 11,
+    "map_lat": 41.281986,
+    "map_lon": 69.205315,
+    "links": []
+  },
+  {
+    "id": "OW-08-006",
+    "map_number": 12,
+    "map_lat": 41.2815,
+    "map_lon": 69.20695,
+    "links": []
+  },
+  {
+    "id": "OW-08-007",
+    "map_number": 13,
+    "map_lat": 41.28144,
+    "map_lon": 69.20733,
+    "links": []
+  },
+  {
+    "id": "OW-08-008",
+    "map_number": 14,
+    "map_lat": 41.28209,
+    "map_lon": 69.20807,
+    "links": []
+  },
+  {
+    "id": "OW-08-012",
+    "map_number": 15,
+    "map_lat": 41.28818,
+    "map_lon": 69.22175,
+    "links": []
+  },
+  {
+    "id": "OW-08-013",
+    "map_number": 16,
+    "map_lat": 41.29357,
+    "map_lon": 69.22659,
+    "links": []
+  },
+  {
+    "id": "OW-09-007",
+    "map_number": 17,
+    "map_lat": 41.30359,
+    "map_lon": 69.29206,
+    "links": []
+  },
+  {
+    "id": "OW-12-005",
+    "map_number": 18,
+    "map_lat": 41.206273,
+    "map_lon": 69.21665,
+    "links": []
+  },
+  {
+    "id": "OW-12-006",
+    "map_number": 19,
+    "map_lat": 41.20616,
+    "map_lon": 69.21658,
+    "links": []
+  },
+  {
+    "id": "OW-01-002",
+    "map_number": 20,
+    "map_lat": 41.3182606,
+    "map_lon": 69.2797213,
+    "links": [
+      [
+        "myunusabad",
+        5859
+      ]
+    ]
+  },
+  {
+    "id": "OW-01-030",
+    "map_number": 21,
+    "map_lat": 41.3615095,
+    "map_lon": 69.2841694,
+    "links": [
+      [
+        "myunusabad",
+        12427
+      ]
+    ]
+  },
+  {
+    "id": "OW-01-034",
+    "map_number": 22,
+    "map_lat": 41.3690191,
+    "map_lon": 69.2845413,
+    "links": [
+      [
+        "myunusabad",
+        32685
+      ]
+    ]
+  },
+  {
+    "id": "OW-02-002",
+    "map_number": 23,
+    "map_lat": 41.310622,
+    "map_lon": 69.29072,
+    "links": [
+      [
+        "hokimiyat_mirzoulugbek",
+        40343
+      ]
+    ]
+  },
+  {
+    "id": "OW-02-014",
+    "map_number": 24,
+    "map_lat": 41.335526,
+    "map_lon": 69.37095,
+    "links": [
+      [
+        "police_uz",
+        17196
+      ]
+    ]
+  },
+  {
+    "id": "OW-04-010",
+    "map_number": 25,
+    "map_lat": 41.3262738,
+    "map_lon": 69.2545199,
+    "links": [
+      [
+        "police_uz",
+        26006
+      ]
+    ]
+  },
+  {
+    "id": "OW-05-001",
+    "map_number": 26,
+    "map_lat": 41.2995,
+    "map_lon": 69.2667,
+    "links": []
+  },
+  {
+    "id": "OW-05-017",
+    "map_number": 27,
+    "map_lat": 41.2938415,
+    "map_lon": 69.2574733,
+    "links": [
+      [
+        "tashkent_land",
+        61250
+      ]
+    ]
+  },
+  {
+    "id": "OW-10-003",
+    "map_number": 28,
+    "map_lat": 41.3050524,
+    "map_lon": 69.2743737,
+    "links": []
+  },
+  {
+    "id": "OW-10-004",
+    "map_number": 29,
+    "map_lat": 41.3061179,
+    "map_lon": 69.2748232,
+    "links": []
+  },
+  {
+    "id": "OW-10-009",
+    "map_number": 30,
+    "map_lat": 41.280824,
+    "map_lon": 69.3014212,
+    "links": []
+  },
+  {
+    "id": "OW-01-024",
+    "map_number": 31,
+    "map_lat": 41.366296,
+    "map_lon": 69.300347,
+    "links": [
+      [
+        "myunusabad",
+        27646
+      ]
+    ]
+  },
+  {
+    "id": "OW-01-050",
+    "map_number": 32,
+    "map_lat": 41.3629413,
+    "map_lon": 69.2768616,
+    "links": []
+  },
+  {
+    "id": "OW-05-016",
+    "map_number": 33,
+    "map_lat": 41.264344,
+    "map_lon": 69.229754,
+    "links": [
+      [
+        "tashkent_land",
+        78011
+      ]
+    ]
+  },
+  {
+    "id": "OW-06-003",
+    "map_number": 34,
+    "map_lat": 41.32967,
+    "map_lon": 69.23393,
+    "links": []
+  },
+  {
+    "id": "OW-06-007",
+    "map_number": 35,
+    "map_lat": 41.3579,
+    "map_lon": 69.22068,
+    "links": []
+  },
+  {
+    "id": "OW-07-016",
+    "map_number": 36,
+    "map_lat": 41.24002,
+    "map_lon": 69.199993,
+    "links": []
+  }
+]

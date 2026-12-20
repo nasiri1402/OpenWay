@@ -1,0 +1,31 @@
+#detail .tabs span{font-size:12px;margin-left:-5px;font-variant-numeric:tabular-nums;color:#666}
+#detail .tabs button[aria-pressed=true] span{color:inherit}
+#detail .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:14px 0 0}
+#detail .gallery button{display:block;border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:#f0f2f5;cursor:zoom-in;padding:0;width:100%;position:relative}
+#detail .gallery img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .2s ease}
+#detail .gallery .attachment img{object-fit:contain}
+#detail .gallery button:only-child{grid-column:1/-1;aspect-ratio:16/10}
+#detail .gallery button:hover img{transform:scale(1.04)}
+#detail .gallery h3{font-size:15px;margin:12px 0 4px;grid-column:1/-1}
+#viewer{width:min(1080px,94vw);overflow:hidden;background:#101114}
+#viewer .bar{background:white;color:#191a1d}
+#viewer .frame{position:relative}
+#viewer .frame img{height:min(78dvh,calc(94dvh - 60px));min-width:0;object-fit:contain}
+#viewer .frame button{position:absolute;top:50%;transform:translateY(-50%);height:44px;width:44px;border-radius:50%;background:#161921b8;color:white;font:34px/1 Arial;padding:0 0 4px}
+#viewer .frame button:hover{background:#171921}
+#viewer .previous{left:10px}#viewer .next{right:10px}
+#viewer button:focus-visible,#detail .gallery button:focus-visible{outline:3px solid #1977f3;outline-offset:-3px}
+@media(prefers-reduced-motion:reduce){#detail .gallery img{transition:none}}
+#map .place.gatepin,.num.gateNumber{border-radius:7px}
+#map .place.gatepin.landmark{border-style:dashed}
+#types .gateFilter{grid-column:1/-1;width:auto;justify-self:stretch;flex-direction:row;align-items:center;justify-content:center;background:#fff0f2;color:#a4122c;border-radius:12px;margin:10px 8px 0;padding:8px;font-size:14px;font-weight:550;gap:9px}
+#types .gateFilter .bubble{height:24px;width:24px;border-radius:6px;background:#c31b36}
+#types .gateFilter svg{width:18px;height:18px}
+#types .gateFilter:hover{background:#ffe1e6}
+#types .gateFilter[aria-pressed=true]{color:white;background:#ac142e}
+#types .gateFilter[aria-pressed=true] .bubble{background:white;color:#ac142e}
+#types .gateFilter:focus-visible{outline:2px solid #1a55ad;outline-offset:2px}
+#list .gateSymbol{display:grid;place-items:center;background:#fff0f2;color:#ac142e}
+#list .gateSymbol svg{width:28px;height:28px;stroke-width:1.6}
+
+#detail .tabs button[hidden]{display:none}

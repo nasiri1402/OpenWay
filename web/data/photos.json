@@ -1,0 +1,703 @@
+{
+  "OW-01-001": {
+    "src": "https://204.12.199.208/media/6b06a4488c0e0e292433.png",
+    "x": 50,
+    "y": 43,
+    "w": 157,
+    "alt": "Низкие рамки перед синей дверью",
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/565141107d8991189e19.png",
+        "alt": "Вид со стороны въезда",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/565141107d8991189e19-sm.jpg"
+      }
+    ],
+    "credit": "© Яндекс Карты · Панорама",
+    "thumb": "https://204.12.199.208/media/6b06a4488c0e0e292433-sm.jpg"
+  },
+  "OW-01-005": {
+    "src": "https://204.12.199.208/media/e2f8d4251294fcab0187.png",
+    "x": 42,
+    "y": 54,
+    "w": 150,
+    "alt": "Дуга позади белого автомобиля",
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/3f106167ddbfba1bd86c.png",
+        "alt": "Общий вид площадки у дома 35",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/3f106167ddbfba1bd86c-sm.jpg"
+      }
+    ],
+    "credit": "© Яндекс Карты · Панорама",
+    "thumb": "https://204.12.199.208/media/e2f8d4251294fcab0187-sm.jpg"
+  },
+  "OW-01-013": {
+    "src": "https://204.12.199.208/media/bb028e415fe91249f3ef.jpg",
+    "x": 50,
+    "y": 61,
+    "w": 100,
+    "alt": "Две треугольные рамки на асфальте",
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/58fd8f94f3268734f191.jpg",
+        "alt": "Две треугольные рамки на асфальте · вид 2",
+        "credit": "@myunusabad · 27093",
+        "doc": false
+      },
+      {
+        "src": "https://204.12.199.208/media/83cd2bd7a70d3c3dc962.jpg",
+        "alt": "Две треугольные рамки на асфальте · вид 3",
+        "credit": "@myunusabad · 27093",
+        "doc": false
+      },
+      {
+        "src": "https://204.12.199.208/media/f42f57f481eb61d1af9a.jpg",
+        "alt": "Две треугольные рамки на асфальте · вид 4",
+        "credit": "@myunusabad · 27093",
+        "doc": false
+      },
+      {
+        "src": "https://204.12.199.208/media/384a609db53ca00df0d5.jpg",
+        "alt": "Проезд рядом с парковочными местами",
+        "credit": "@myunusabad · 27111",
+        "doc": false
+      },
+      {
+        "src": "https://204.12.199.208/media/f64fd36f8b47a4dd88c0.jpg",
+        "alt": "Автомобили у бордюра",
+        "credit": "@myunusabad · 27146",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/f64fd36f8b47a4dd88c0-sm.jpg"
+      }
+    ],
+    "credit": "Фото · @myunusabad"
+  },
+  "OW-01-014": {
+    "src": "https://204.12.199.208/media/0b0731d70cca012c814f.jpg",
+    "x": 50,
+    "y": 58,
+    "w": 100,
+    "alt": "Рамка и низкая перекладина",
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/b886145fb2fca2d68e24.jpg",
+        "alt": "Кадр из публикации о проходе у дома",
+        "credit": "@myunusabad · 34396",
+        "doc": false
+      },
+      {
+        "src": "https://204.12.199.208/media/6721321f3e68f4fbc554.jpg",
+        "alt": "Скриншот обращения",
+        "credit": "@myunusabad · 34396",
+        "doc": true
+      },
+      {
+        "src": "https://204.12.199.208/media/34bbf64a24bf6a18459d.jpg",
+        "alt": "Публикация о тротуаре",
+        "credit": "@myunusabad · 34396",
+        "doc": true
+      },
+      {
+        "src": "https://204.12.199.208/media/13c73941be785ec0c120.jpg",
+        "alt": "Обсуждение во дворе",
+        "credit": "@myunusabad · 34396",
+        "doc": true
+      },
+      {
+        "src": "https://204.12.199.208/media/101330691e4ef8bdc7f7.jpg",
+        "alt": "Скриншот публикации о рамках",
+        "credit": "@myunusabad · 34396",
+        "doc": true
+      }
+    ],
+    "credit": "Фото · @myunusabad",
+    "thumb": "https://204.12.199.208/media/0b0731d70cca012c814f-sm.jpg"
+  },
+  "OW-01-038": {
+    "src": "https://204.12.199.208/media/ac2f84f567acf1a74287.jpg",
+    "x": 50,
+    "y": 52,
+    "w": 100,
+    "alt": "Ограничители рядом с навесом",
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/9c2a1c934812e9f2e24a.jpg",
+        "alt": "Ограничители рядом с навесом · вид 2",
+        "credit": "@myunusabad · 30167",
+        "doc": false
+      },
+      {
+        "src": "https://204.12.199.208/media/2407ab03c960b09100c3.jpg",
+        "alt": "Ограничители рядом с навесом · вид 3",
+        "credit": "@myunusabad · 30585",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/2407ab03c960b09100c3-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/8cd8700f53da16227075.jpg",
+        "alt": "Ограничители рядом с навесом · вид 4",
+        "credit": "@myunusabad · 30585",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/8cd8700f53da16227075-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/e8fbdc902f359286e191.jpg",
+        "alt": "Ограничители рядом с навесом · вид 5",
+        "credit": "@myunusabad · 30585",
+        "doc": false
+      },
+      {
+        "src": "https://204.12.199.208/media/accc4ecae6b0380f49f4.jpg",
+        "alt": "Схема из публикации",
+        "credit": "@myunusabad · 30167",
+        "doc": true
+      },
+      {
+        "src": "https://204.12.199.208/media/47638197a0891271996d.jpg",
+        "alt": "Иллюстрация навеса",
+        "credit": "@myunusabad · 30167",
+        "doc": true
+      },
+      {
+        "src": "https://204.12.199.208/media/2873a68df9a8bf390dcf.jpg",
+        "alt": "Иллюстрация блокиратора",
+        "credit": "@myunusabad · 30585",
+        "doc": true
+      }
+    ],
+    "credit": "Фото · @myunusabad"
+  },
+  "OW-01-039": {
+    "src": "https://204.12.199.208/media/2e1561ade6d2dbfca883.jpg",
+    "x": 48,
+    "y": 74,
+    "w": 100,
+    "alt": "Рамка у подъезда",
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/cfe01b29798087594b52.jpg",
+        "alt": "Рамка у подъезда · вид 2",
+        "credit": "@myunusabad · 8277",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/cfe01b29798087594b52-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/dfffcda6e38f3b69ad4e.jpg",
+        "alt": "Рамка у подъезда · вид 3",
+        "credit": "@myunusabad · 8277",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/dfffcda6e38f3b69ad4e-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/f46ec79714f14fb402cf.jpg",
+        "alt": "Рамка у подъезда · вид 4",
+        "credit": "@myunusabad · 8277",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/f46ec79714f14fb402cf-sm.jpg"
+      }
+    ],
+    "credit": "Фото · @myunusabad",
+    "thumb": "https://204.12.199.208/media/2e1561ade6d2dbfca883-sm.jpg"
+  },
+  "OW-01-049": {
+    "src": "https://204.12.199.208/media/2920d851722d00f346dd.jpg",
+    "x": 57,
+    "y": 48,
+    "w": 100,
+    "alt": "Поднятая рамка у белой машины",
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/6af0324f4fdf30027aee.jpg",
+        "alt": "Поднятая рамка у белой машины · вид 2",
+        "credit": "@myunusabad · 9565",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/6af0324f4fdf30027aee-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/cdf9bd621d418020caca.jpg",
+        "alt": "Поднятая рамка у белой машины · вид 3",
+        "credit": "@myunusabad · 9565",
+        "doc": false
+      },
+      {
+        "src": "https://204.12.199.208/media/176c24a88f415d45cb4d.jpg",
+        "alt": "Поднятая рамка у белой машины · вид 4",
+        "credit": "@myunusabad · 9565",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/176c24a88f415d45cb4d-sm.jpg"
+      }
+    ],
+    "credit": "Фото · @myunusabad",
+    "thumb": "https://204.12.199.208/media/2920d851722d00f346dd-sm.jpg"
+  },
+  "OW-01-053": {
+    "src": "https://204.12.199.208/media/408b8cdf8e410bfe9036.jpg",
+    "x": 50,
+    "y": 21,
+    "w": 100,
+    "alt": "Две рамки у жёлтой разметки",
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/8667814a35df1b834cb8.jpg",
+        "alt": "Общий вид парковки вдоль здания",
+        "credit": "@myunusabad · 2721",
+        "doc": false
+      },
+      {
+        "src": "https://204.12.199.208/media/29b34266ee8ac5b9668f.jpg",
+        "alt": "Рамка у стены дома",
+        "credit": "@myunusabad · 2859",
+        "doc": false
+      }
+    ],
+    "credit": "Фото · @myunusabad"
+  },
+  "OW-01-054": {
+    "src": "https://204.12.199.208/media/183d4cd9b0ea0cf1ea42.jpg",
+    "x": 50,
+    "y": 66,
+    "w": 100,
+    "alt": "Ограничители по сторонам арыка",
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/4f52631c889005cd703b.jpg",
+        "alt": "Общий вид проезда и парковки у арыка",
+        "credit": "@myunusabad · 29468",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/4f52631c889005cd703b-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/f736c47788ec6d670956.jpg",
+        "alt": "Вид вдоль арыка в сторону навеса",
+        "credit": "@myunusabad · 29468",
+        "doc": false
+      }
+    ],
+    "credit": "Фото · @myunusabad",
+    "thumb": "https://204.12.199.208/media/183d4cd9b0ea0cf1ea42-sm.jpg"
+  },
+  "OW-01-055": {
+    "src": "https://204.12.199.208/media/387bf5f9ba59af018e88.jpg",
+    "x": 50,
+    "y": 42,
+    "w": 100,
+    "alt": "Зелёный металлический бокс",
+    "more": [],
+    "credit": "Обложка видео · @myunusabad"
+  },
+  "OW-08-001": {
+    "src": "https://204.12.199.208/media/bb296c4ca87f92f9b18b.jpg",
+    "x": 46,
+    "y": 49,
+    "w": 222,
+    "alt": "Две поднятые дуги на бетонной площадке",
+    "more": [],
+    "credit": "© Яндекс Карты · Панорама"
+  },
+  "OW-08-006": {
+    "src": "https://204.12.199.208/media/a5659aaf5fbd5dcb85d5.jpg",
+    "x": 53,
+    "y": 50,
+    "w": 240,
+    "alt": "Складная дуга у решётки водостока",
+    "more": [],
+    "credit": "© Яндекс Карты · Панорама"
+  },
+  "OW-08-007": {
+    "src": "https://204.12.199.208/media/c0c240d5f179bdb52270.jpg",
+    "x": 60,
+    "y": 36,
+    "w": 165,
+    "alt": "Белая решётчатая ограда под навесом",
+    "more": [],
+    "credit": "© Яндекс Карты · Панорама"
+  },
+  "OW-08-008": {
+    "src": "https://204.12.199.208/media/cf9261f1d874be226ba7.jpg",
+    "x": 34,
+    "y": 37,
+    "w": 148,
+    "alt": "Ряд ворот перед автомобилями",
+    "more": [],
+    "credit": "© Яндекс Карты · Панорама"
+  },
+  "OW-08-012": {
+    "src": "https://204.12.199.208/media/550882a8165377a20a3e.jpg",
+    "x": 49,
+    "y": 53,
+    "w": 290,
+    "alt": "Жёлто-чёрная рама слева от дерева",
+    "more": [],
+    "credit": "© Яндекс Карты · Панорама"
+  },
+  "OW-08-013": {
+    "src": "https://204.12.199.208/media/91783950bd181d4e87a1.jpg",
+    "x": 24,
+    "y": 39,
+    "w": 168,
+    "alt": "Решётчатые створки у магазина",
+    "more": [],
+    "credit": "© Яндекс Карты · Панорама"
+  },
+  "OW-09-007": {
+    "src": "https://204.12.199.208/media/d7284c377067fc9ed4f0.jpg",
+    "x": 65,
+    "y": 62,
+    "w": 130,
+    "alt": "Сложенные дуги возле забора",
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/ce06cc93440f4cb3b219.jpg",
+        "alt": "Четыре секции у ограды",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/ce06cc93440f4cb3b219-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/bae5e953c0e4092fb6b5.jpg",
+        "alt": "Линия разметки со стороны проезда",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/bae5e953c0e4092fb6b5-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/57ecbd37cdd9668ef17d.jpg",
+        "alt": "Общий вид улицы",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/57ecbd37cdd9668ef17d-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/993153c660c41f43aaf5.jpg",
+        "alt": "Ряд с противоположной стороны",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/993153c660c41f43aaf5-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/1debbd7346bd4e9a4d07.jpg",
+        "alt": "Ближняя секция",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/1debbd7346bd4e9a4d07-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/9925d87d5e0571851229.jpg",
+        "alt": "Деревья у стоянки",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/9925d87d5e0571851229-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/b795b01c69395d84302a.jpg",
+        "alt": "Вид от забора",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/b795b01c69395d84302a-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/8e432c78b0b388f0c694.jpg",
+        "alt": "Площадка у дерева",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/8e432c78b0b388f0c694-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/13db8b0883e6ea91e917.jpg",
+        "alt": "Ограда вдоль проезда",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/13db8b0883e6ea91e917-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/286f91936bdf83326687.jpg",
+        "alt": "Подъезд к стоянке",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/286f91936bdf83326687-sm.jpg"
+      }
+    ],
+    "credit": "© Яндекс Карты · Панорама",
+    "thumb": "https://204.12.199.208/media/d7284c377067fc9ed4f0-sm.jpg"
+  },
+  "OW-12-005": {
+    "src": "https://204.12.199.208/media/9fae1480489b299dcfde.png",
+    "x": 50,
+    "y": 46,
+    "w": 205,
+    "alt": "Парковочные ограничители под навесом",
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/b7a06ce7f3b32f984ad7.png",
+        "alt": "Навес и проезд у дома 24 · chains",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/b7a06ce7f3b32f984ad7-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/975a5369e072cc9f56dd.png",
+        "alt": "Навес и проезд у дома 24 · C2",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/975a5369e072cc9f56dd-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/4796a97e6366ecd20e22.png",
+        "alt": "Навес и проезд у дома 24 · R-ya",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/4796a97e6366ecd20e22-sm.jpg"
+      }
+    ],
+    "credit": "© Яндекс Карты · Панорама",
+    "thumb": "https://204.12.199.208/media/9fae1480489b299dcfde-sm.jpg"
+  },
+  "OW-12-006": {
+    "src": "https://204.12.199.208/media/15dd6c70247f3f20fdb3.png",
+    "x": 53,
+    "y": 26,
+    "w": 228,
+    "alt": "Дуга перед оградой стоянки",
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/7835105af8057e5dac19.png",
+        "alt": "Стоянка у 16А и дома 36 · B",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/7835105af8057e5dac19-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/20aafb78c99df9666b10.png",
+        "alt": "Стоянка у 16А и дома 36 · D",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/20aafb78c99df9666b10-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/7bb35dc7d50533470d48.png",
+        "alt": "Стоянка у 16А и дома 36 · E",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/7bb35dc7d50533470d48-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/ad5780f052a288a0f9b7.png",
+        "alt": "Стоянка у 16А и дома 36 · F",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/ad5780f052a288a0f9b7-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/0a2632668db73e0208f1.png",
+        "alt": "Стоянка у 16А и дома 36 · G",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/0a2632668db73e0208f1-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/46c3b8940893692a5c54.png",
+        "alt": "Стоянка у 16А и дома 36 · H",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/46c3b8940893692a5c54-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/9a299da7072def631a53.png",
+        "alt": "Стоянка у 16А и дома 36 · I1",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/9a299da7072def631a53-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/1566cf998eac45625072.png",
+        "alt": "Стоянка у 16А и дома 36 · I4",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/1566cf998eac45625072-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/b4739c5dd77a305ba067.png",
+        "alt": "Стоянка у 16А и дома 36 · I9",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/b4739c5dd77a305ba067-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/b13b081723cbf6f7c2b6.png",
+        "alt": "Стоянка у 16А и дома 36 · P",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/b13b081723cbf6f7c2b6-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/269bfe8b88b797ba489b.png",
+        "alt": "Стоянка у 16А и дома 36 · W2",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/269bfe8b88b797ba489b-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/b3fe8eac7aa34d38caf5.png",
+        "alt": "Стоянка у 16А и дома 36 · W3",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/b3fe8eac7aa34d38caf5-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/ed3b8c5e6c17aeac755c.png",
+        "alt": "Стоянка у 16А и дома 36 · W4",
+        "credit": "© Яндекс Карты · Панорама",
+        "doc": false,
+        "thumb": "https://204.12.199.208/media/ed3b8c5e6c17aeac755c-sm.jpg"
+      }
+    ],
+    "credit": "© Яндекс Карты · Панорама",
+    "thumb": "https://204.12.199.208/media/15dd6c70247f3f20fdb3-sm.jpg"
+  },
+  "OW-01-002": {
+    "src": "https://204.12.199.208/media/f7339023c0292e209a82.jpg",
+    "alt": "Проезд у дома 1А после сообщения о снятии стрелы · 1",
+    "credit": "Материалы · @myunusabad",
+    "x": 50,
+    "y": 50,
+    "w": 100,
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/bc351df81beab681e76b.jpg",
+        "alt": "Проезд у дома 1А после сообщения о снятии стрелы · 2",
+        "credit": "Материалы · @myunusabad"
+      },
+      {
+        "src": "https://204.12.199.208/media/64532e1cb262c15bd7cb.jpg",
+        "alt": "Проезд у дома 1А после сообщения о снятии стрелы · 3",
+        "credit": "Материалы · @myunusabad",
+        "thumb": "https://204.12.199.208/media/64532e1cb262c15bd7cb-sm.jpg"
+      }
+    ]
+  },
+  "OW-01-024": {
+    "src": "https://204.12.199.208/media/fa0c1913a61ac9e4c6ff.jpg",
+    "alt": "Ночной вид двора между домами 53 и 65",
+    "credit": "Материалы · @myunusabad",
+    "x": 50,
+    "y": 50,
+    "w": 100,
+    "more": []
+  },
+  "OW-01-030": {
+    "src": "https://204.12.199.208/media/f8b3a65867444f90a9e9.jpg",
+    "alt": "Стрела перед стоянкой у дома 23 · 1",
+    "credit": "Материалы · @myunusabad",
+    "x": 50,
+    "y": 50,
+    "w": 100,
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/75b8d67202af3a8aff73.jpg",
+        "alt": "Стрела перед стоянкой у дома 23 · 2",
+        "credit": "Материалы · @myunusabad",
+        "thumb": "https://204.12.199.208/media/75b8d67202af3a8aff73-sm.jpg"
+      }
+    ],
+    "thumb": "https://204.12.199.208/media/f8b3a65867444f90a9e9-sm.jpg"
+  },
+  "OW-01-034": {
+    "src": "https://204.12.199.208/media/c0fdd20eaf413334f44b.jpg",
+    "alt": "Въезд на стоянку у дома 37 · 1",
+    "credit": "Материалы · @myunusabad",
+    "x": 50,
+    "y": 50,
+    "w": 100,
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/c93e826b7e72b7235a27.jpg",
+        "alt": "Въезд на стоянку у дома 37 · 2",
+        "credit": "Материалы · @myunusabad"
+      },
+      {
+        "src": "https://204.12.199.208/media/ef263287d6dcbaf68737.jpg",
+        "alt": "Въезд на стоянку у дома 37 · 3",
+        "credit": "Материалы · @myunusabad",
+        "thumb": "https://204.12.199.208/media/ef263287d6dcbaf68737-sm.jpg"
+      },
+      {
+        "src": "https://204.12.199.208/media/b178c4a140ef9560871a.jpg",
+        "alt": "Въезд на стоянку у дома 37 · 4",
+        "credit": "Материалы · @myunusabad"
+      }
+    ]
+  },
+  "OW-02-002": {
+    "src": "https://204.12.199.208/media/deb6a2dac135b3df23a3.jpg",
+    "alt": "Шлагбаум у дома 40 на Ц-1",
+    "credit": "Материалы · @POLICE_UZ",
+    "x": 50,
+    "y": 50,
+    "w": 100,
+    "more": []
+  },
+  "OW-02-014": {
+    "src": "https://204.12.199.208/media/6be4902d9c54381c5bb6.jpg",
+    "alt": "Проезд у дома 14 на Карасу-1 · 1",
+    "credit": "Материалы · @POLICE_UZ",
+    "x": 50,
+    "y": 50,
+    "w": 100,
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/add3695239a143de9656.jpg",
+        "alt": "Проезд у дома 14 на Карасу-1 · 2",
+        "credit": "Материалы · @POLICE_UZ"
+      }
+    ]
+  },
+  "OW-04-010": {
+    "src": "https://204.12.199.208/media/5f4c53b84e40ef66642b.jpg",
+    "alt": "Проезд у дома 13 в Жангохе",
+    "credit": "Материалы · @POLICE_UZ",
+    "x": 50,
+    "y": 50,
+    "w": 100,
+    "more": []
+  },
+  "OW-05-016": {
+    "src": "https://204.12.199.208/media/a1baadf2dc88d5bc1f1a.jpg",
+    "alt": "Шлагбаум у дома 136 на улице Шота Руставели",
+    "credit": "Материалы · @Tashkent_Land",
+    "x": 50,
+    "y": 50,
+    "w": 100,
+    "more": []
+  },
+  "OW-05-001": {
+    "src": "https://204.12.199.208/media/5ac4bcc9f792a5b3613d.png",
+    "alt": "Стрела на въезде с улицы Тафаккур",
+    "credit": "© Яндекс Карты · Панорама",
+    "x": 50,
+    "y": 32,
+    "w": 100,
+    "more": [],
+    "thumb": "https://204.12.199.208/media/5ac4bcc9f792a5b3613d-sm.jpg"
+  },
+  "OW-06-003": {
+    "src": "https://204.12.199.208/media/f438d1b3abd80480665a.png",
+    "alt": "Основной въезд с Фароби у фургона · 1",
+    "credit": "© Яндекс Карты · Панорама",
+    "x": 50,
+    "y": 32,
+    "w": 100,
+    "more": [
+      {
+        "src": "https://204.12.199.208/media/845ed6361d7b0298f5b9.png",
+        "alt": "Основной въезд с Фароби у фургона · 2",
+        "credit": "© Яндекс Карты · Панорама",
+        "thumb": "https://204.12.199.208/media/845ed6361d7b0298f5b9-sm.jpg"
+      }
+    ],
+    "thumb": "https://204.12.199.208/media/f438d1b3abd80480665a-sm.jpg"
+  }
+}

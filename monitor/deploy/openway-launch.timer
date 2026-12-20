@@ -1,0 +1,9 @@
+[Unit]
+Description=Start OpenWay collection on Tashkent midnight
+[Timer]
+OnCalendar=*-*-* 00:00:00 Asia/Tashkent
+Persistent=true
+AccuracySec=1s
+Unit=openway-monitor.service
+[Install]
+WantedBy=timers.target

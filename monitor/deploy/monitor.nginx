@@ -1,0 +1,14 @@
+    # Add a same-origin feed without modifying the current static release.
+    # sub_filter '</body>' '<script src="/openway-monitor.js" defer></script></body>';
+    sub_filter_once on;
+    location = /openway-monitor.js {
+        alias /opt/openway-monitor/live.js;
+        default_type application/javascript;
+        expires -1;
+    }
+    location = /openway-live.geojson {
+        alias /var/lib/openway-delivery/new.geojson;
+        disable_symlinks on;
+        default_type application/geo+json;
+        expires -1;
+    }

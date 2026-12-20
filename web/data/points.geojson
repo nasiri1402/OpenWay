@@ -1,0 +1,1301 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "OW-01-001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.27844,
+          41.37327
+        ]
+      },
+      "properties": {
+        "id": "OW-01-001",
+        "district": "01",
+        "address": "8-й квартал, торец дома 47 у въезда со стороны дома 24, напротив детсада 206",
+        "category": "P1",
+        "observation": "По двум видам проекта перед синей дверью четыре низких жёлто-чёрных устройства, похожих на сложенные блокираторы. Улица открыта. В виде 218° различимы четыре опущенные дуги вокруг оснований.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.278568%2C41.373240&panorama%5Bdirection%5D=218.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.278462%2C41.373322&panorama%5Bspan%5D=111.412415%2C60.000000&z=19",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.278568%2C41.373240&panorama%5Bdirection%5D=218.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.278462%2C41.373322&panorama%5Bspan%5D=111.412415%2C60.000000&z=19",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Юнусабадский",
+        "precision": "approximate",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Складные дуги",
+        "alternative": "Возможен общий контроль доступа к площадке. Разметки нет.",
+        "priority": true,
+        "number": 1,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.299566,
+          41.372125
+        ]
+      },
+      "properties": {
+        "id": "OW-01-005",
+        "district": "01",
+        "address": "13-й квартал, Ахилобод, дом 35, напротив дома 5 в 14-м квартале",
+        "category": "P1",
+        "observation": "Виден номер 35, жёлтая труба, поднятая дуга позади белой машины и ещё два низких устройства. Улица открыта. Сообщение о снятии напротив к этому ряду не относится.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?lang=ru&l=stv%2Csta&ll=69.299568%2C41.372267&z=19&panorama%5Bdirection%5D=177.961023%2C-6.297467&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.299568%2C41.372267&panorama%5Bspan%5D=36.975289%2C15.000000",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?lang=ru&l=stv%2Csta&ll=69.299568%2C41.372267&z=19&panorama%5Bdirection%5D=177.961023%2C-6.297467&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.299568%2C41.372267&panorama%5Bspan%5D=36.975289%2C15.000000",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Юнусабадский",
+        "precision": "approximate",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Дуга и низкие устройства",
+        "alternative": "Положение двух низких устройств не установлено. Демонтаж у №5 относится к другой стороне.",
+        "priority": true,
+        "number": 2,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-013",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.260734,
+          41.3685481
+        ]
+      },
+      "properties": {
+        "id": "OW-01-013",
+        "district": "01",
+        "address": "6-й квартал, дом 26, Туркистон",
+        "category": "P1",
+        "observation": "На одном фото две поднятые треугольные рамки на асфальте. В продолжении описана невозможность разъезда легкового и грузового автомобилей и трудности для спецслужб. Адрес июльского отчёта не установлен.",
+        "source_url": "https://t.me/myunusabad/27093",
+        "source_date": "2026-03-29",
+        "pano_url": "",
+        "pano_year": "",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Юнусабадский",
+        "precision": "address",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Треугольные блокираторы",
+        "alternative": "Карман также нужен для разъезда. Июльский навес по адресу не привязан.",
+        "priority": true,
+        "number": 3,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-014",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2876628,
+          41.368165
+        ]
+      },
+      "properties": {
+        "id": "OW-01-014",
+        "district": "01",
+        "address": "11-й квартал, дом 21, подъезд 5",
+        "category": "P1",
+        "observation": "По фотоматериалам видны поднятая рамка и низкая перекладина справа. Прежняя трактовка второй как сложенной рамки не подтверждена. Автор приводит обращение 385233. Его текущий статус неизвестен. Покрытие на панораме скрыто машинами.",
+        "source_url": "https://t.me/myunusabad/34396",
+        "source_date": "2026-10-16",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?lang=ru&l=stv%2Csta&ll=69.28756%2C41.368321&z=19&panorama%5Bdirection%5D=338%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.28756%2C41.368321&panorama%5Bspan%5D=111.412415%2C60.000000",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Юнусабадский",
+        "precision": "address",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Рамка и низкая перекладина",
+        "alternative": "Правая труба может быть боковым разделителем, шарнир не виден.",
+        "priority": true,
+        "number": 4,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-038",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2903716,
+          41.3265139
+        ]
+      },
+      "properties": {
+        "id": "OW-01-038",
+        "district": "01",
+        "address": "Улица Осиё, дом 12",
+        "category": "P1",
+        "observation": "На фото у стены навес и ограничители. Повторная жалоба через 12 дней. Устройства с разных видов не суммируются. На третьем снимке https://t.me/myunusabad/30585 видны три поднятых устройства в размеченных секциях. Улица на штампе отличается от адреса автора.",
+        "source_url": "https://t.me/myunusabad/30167",
+        "source_date": "2026-06-13",
+        "pano_url": "",
+        "pano_year": "",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Юнусабадский",
+        "precision": "address",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Две треугольные и одна прямоугольная рамки",
+        "alternative": "На снимке указана улица Чингиза Айтматова, адрес Осиё, 12 дан автором. Навес и ряд могут относиться к разным сторонам.",
+        "priority": true,
+        "number": 5,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-039",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2872502,
+          41.3713686
+        ]
+      },
+      "properties": {
+        "id": "OW-01-039",
+        "district": "01",
+        "address": "11-й квартал · дом 34",
+        "category": "P1",
+        "observation": "На фотографиях у подъезда видны жёлтая конструкция и рамка. Текущий режим неизвестен.",
+        "source_url": "https://t.me/myunusabad/8277",
+        "source_date": "2024-11-06",
+        "pano_url": "",
+        "pano_year": "",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Юнусабадский",
+        "precision": "address",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Парковочные рамки",
+        "alternative": "Стойки рядом могут защищать деревья. Границы мест неясны.",
+        "priority": true,
+        "number": 6,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-049",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2945408,
+          41.361236
+        ]
+      },
+      "properties": {
+        "id": "OW-01-049",
+        "district": "01",
+        "address": "3-й квартал, дом 17",
+        "category": "P1",
+        "observation": "На фотографиях поднятая рамка и сложенное устройство под автомобилем. Удаление не подтверждено.",
+        "source_url": "https://t.me/myunusabad/9565",
+        "source_date": "2024-12-13",
+        "pano_url": "",
+        "pano_year": "",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Юнусабадский",
+        "precision": "address",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Складные рамки",
+        "alternative": "Границы мест не видны. Кто управляет рамками, неизвестно.",
+        "priority": true,
+        "number": 7,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-053",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2845413,
+          41.3690191
+        ]
+      },
+      "properties": {
+        "id": "OW-01-053",
+        "district": "01",
+        "address": "8-й квартал, у дома 37, ряд с жёлтой разметкой",
+        "category": "P1",
+        "observation": "На фото 25 мая в соседних секциях одна рамка поднята, другая лежит. В сообщении 10 мая видна одна поднятая. Ориентир дома из A22. Совпадение со стоянкой OW-01-034 не установлено.",
+        "source_url": "https://t.me/myunusabad/3052",
+        "source_date": "2024-05-25",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.284587%2C41.369043&panorama%5Bdirection%5D=54%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.283947%2C41.368991&panorama%5Bspan%5D=111.412415%2C60.000000&z=18",
+        "pano_year": "",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Юнусабадский",
+        "precision": "address",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Складные рамки",
+        "alternative": "Связь с въездом OW-01-034 неизвестна. Промежуточное снятие со слов автора.",
+        "priority": true,
+        "number": 8,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-054",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.286988,
+          41.31941
+        ]
+      },
+      "properties": {
+        "id": "OW-01-054",
+        "district": "01",
+        "address": "Ц-2, дом 24, тупик у открытого арыка и зелёной ограды",
+        "category": "P1",
+        "observation": "У белой машины слева сложена рамка. По другую сторону арыка перед машиной под тентом видна поднятая рамка. Выезд, по автору, перекрыла машина. Центр вероятного дома №24 на проезде Алайского базара. На восточном торце OSM отмечает маникюрный салон. Арык и тент не привязаны.",
+        "source_url": "https://t.me/myunusabad/29468",
+        "source_date": "2026-05-30",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.286991%2C41.319260&panorama%5Bdirection%5D=278.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.286994%2C41.319764&panorama%5Bspan%5D=101.796303%2C60.000000&z=19",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Юнусабадский",
+        "precision": "approximate",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Складные рамки",
+        "alternative": "Возможны разные пользователи. Тент отдельно не считался. Стрелы у салона OW-01-007 стоят на другом покрытии.",
+        "priority": true,
+        "number": 9,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-055",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.277988,
+          41.366561
+        ]
+      },
+      "properties": {
+        "id": "OW-01-055",
+        "district": "01",
+        "address": "4-й квартал, Биллур, у домов 50–52, зелёный бокс у дерева",
+        "category": "P1",
+        "observation": "На обложке видео виден один металлический бокс с двустворчатыми воротами и замком. В тексте жители упоминают несколько гаражей. Ориентир центра дома 51 среди №50–52. Между №50 и №51 размечен дворовый проезд. Гараж к конкретной стороне не привязан. Ориентир прежний.",
+        "source_url": "https://t.me/myunusabad/9289",
+        "source_date": "2024-12-05",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?lang=ru&l=stv%2Csta&ll=69.279867%2C41.365465&z=19&panorama%5Bdirection%5D=308%2C-6&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.279867%2C41.365465&panorama%5Bspan%5D=111.412415%2C60",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Юнусабадский",
+        "precision": "approximate",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Запираемый гаражный бокс",
+        "alternative": "Видна конструкция для индивидуального доступа. Использование внутри и число машин неизвестны.",
+        "priority": true,
+        "number": 10,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-08-001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.205315,
+          41.281986
+        ]
+      },
+      "properties": {
+        "id": "OW-08-001",
+        "district": "08",
+        "address": "Квартал Ц, площадка между домами 26 и 30",
+        "category": "P1",
+        "observation": "Две поднятые складные дуги на бетонной площадке. Низкие перила по краям отдельно не считались. На асфальте за площадкой есть просвет.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.209000%2C41.280500&panorama%5Bdirection%5D=335.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.205336%2C41.281939&panorama%5Bspan%5D=111.412415%2C60.000000&z=16",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.209000%2C41.280500&panorama%5Bdirection%5D=335.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.205336%2C41.281939&panorama%5Bspan%5D=111.412415%2C60.000000&z=16",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Чиланзарский",
+        "precision": "approximate",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Складные парковочные дуги",
+        "alternative": "Возможен общий запрет заезда на часть площадки. Порядок доступа неизвестен.",
+        "priority": true,
+        "number": 11,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-08-006",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.20695,
+          41.2815
+        ]
+      },
+      "properties": {
+        "id": "OW-08-006",
+        "district": "08",
+        "address": "Квартал Ц, дом 49, ближний край навеса у водоотводной решётки со стороны дома 43",
+        "category": "P1",
+        "observation": "У решётки на бетоне лежит сложенная чёрно-жёлтая П-образная дуга с центральной тягой и пластиной у основания. Крепёж к бетону и замок не различимы. Два полосатых упора и частично скрытые детали дальше по ряду не считались.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.209000%2C41.280500&panorama%5Bdirection%5D=168.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.206944%2C41.281547&panorama%5Bspan%5D=117.761441%2C60.000000&z=16",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.209000%2C41.280500&panorama%5Bdirection%5D=168.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.206944%2C41.281547&panorama%5Bspan%5D=117.761441%2C60.000000&z=16",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Чиланзарский",
+        "precision": "approximate",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Складная парковочная дуга",
+        "alternative": "Возможен общий запрет заезда. Фиксация к бетону, работа механизма и порядок доступа неизвестны.",
+        "priority": true,
+        "number": 12,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-08-007",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.20733,
+          41.28144
+        ]
+      },
+      "properties": {
+        "id": "OW-08-007",
+        "district": "08",
+        "address": "Квартал Ц, торец дома 42 напротив указателей 49 и 50",
+        "category": "P1",
+        "observation": "Белая машина стоит под навесом внутри белой решётчатой ограды.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.209000%2C41.280500&panorama%5Bdirection%5D=65.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.207168%2C41.281418&panorama%5Bspan%5D=117.761441%2C60.000000&z=19",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.209000%2C41.280500&panorama%5Bdirection%5D=65.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.207168%2C41.281418&panorama%5Bspan%5D=117.761441%2C60.000000&z=19",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Чиланзарский",
+        "precision": "approximate",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Огороженный навес со створками",
+        "alternative": "Возможна общая стоянка дома. Замок и порядок доступа не установлены.",
+        "priority": true,
+        "number": 13,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-08-008",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.20807,
+          41.28209
+        ]
+      },
+      "properties": {
+        "id": "OW-08-008",
+        "district": "08",
+        "address": "Квартал Ц, крытый ряд напротив северного торца 42, у ориентира 6В со стороны 46",
+        "category": "P1",
+        "observation": "За решётчатыми воротами под одной крышей видны как минимум две машины.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.209000%2C41.280500&panorama%5Bdirection%5D=93.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.207888%2C41.282070&panorama%5Bspan%5D=117.761441%2C60.000000&z=19",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.209000%2C41.280500&panorama%5Bdirection%5D=93.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.207888%2C41.282070&panorama%5Bspan%5D=117.761441%2C60.000000&z=19",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Чиланзарский",
+        "precision": "approximate",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Крытый ряд с решётчатыми воротами",
+        "alternative": "Возможен организованный гаражный ряд. Принадлежность к 6В и наличие замков не подтверждены.",
+        "priority": true,
+        "number": 14,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-08-012",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.22175,
+          41.28818
+        ]
+      },
+      "properties": {
+        "id": "OW-08-012",
+        "district": "08",
+        "address": "Массив Е, между 5 и 14, бетонный карман со стороны 14",
+        "category": "P1",
+        "observation": "На бетоне лежит жёлто-чёрная рама с внутренней планкой. Дальше виден светлый предмет неопределённой формы.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.221828%2C41.288172&panorama%5Bdirection%5D=239.831466%2C-9.056095&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.221880%2C41.288232&panorama%5Bspan%5D=41.385133%2C15.000000&z=18",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.221828%2C41.288172&panorama%5Bdirection%5D=239.831466%2C-9.056095&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.221880%2C41.288232&panorama%5Bspan%5D=41.385133%2C15.000000&z=18",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Чиланзарский",
+        "precision": "approximate",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Сложенная парковочная дуга",
+        "alternative": "Крепление к покрытию и замок не различимы. Нельзя исключить общий запрет въезда на часть площадки.",
+        "priority": true,
+        "number": 15,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-08-013",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.22659,
+          41.29357
+        ]
+      },
+      "properties": {
+        "id": "OW-08-013",
+        "district": "08",
+        "address": "Новза, проезд у Donish Market между ориентиром мечеть Новза и домами 13 и 3",
+        "category": "P1",
+        "observation": "По разные стороны магазина видны машины за решётчатыми створками. У дерева на углу стоит отдельный крытый бокс с машиной.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.226512%2C41.293553&panorama%5Bdirection%5D=38.430746%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.226512%2C41.293553&z=18",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.226512%2C41.293553&panorama%5Bdirection%5D=38.430746%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.226512%2C41.293553&z=18",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Чиланзарский",
+        "precision": "approximate",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "Ряды крытых решётчатых секций",
+        "alternative": "Возможна организованная гаражная стоянка. Принадлежность к домам, магазину или мечети не установлена.",
+        "priority": true,
+        "number": 16,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-09-007",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.29206,
+          41.30359
+        ]
+      },
+      "properties": {
+        "id": "OW-09-007",
+        "district": "09",
+        "address": "3-й проезд Садыка Азимова, парковочный ряд у цветной ограды 20А, до угла Улмаса Умарбекова",
+        "category": "P1",
+        "observation": "С юго-запада видны четыре опущенные жёлтые дуги с тёмными основаниями, по одной внутри каждой из четырёх соседних секций. Длинные чёрно-жёлтые разделители проходят по границам мест. У ближней дуги виден стык с корпусом. Анкеры, оси шарниров и работоспособность по снимкам не установить. Проезд открыт.",
+        "source_url": "https://yandex.uz/map-widget/v1/?l=stv%2Csta&lang=ru&ll=69.29186%2C41.303473&panorama%5Bdirection%5D=44%2C-5&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.29186%2C41.303473&panorama%5Bspan%5D=75%2C50.00&z=19",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/map-widget/v1/?l=stv%2Csta&lang=ru&ll=69.29186%2C41.303473&panorama%5Bdirection%5D=44%2C-5&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.29186%2C41.303473&panorama%5Bspan%5D=75%2C50.00&z=19",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Яшнабадский",
+        "precision": "approximate",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "вероятные складные дуги",
+        "alternative": "У ближней дуги виден стык с корпусом. Анкеры, оси шарниров и работоспособность по снимкам не установить. Проезд открыт.",
+        "priority": true,
+        "number": 17,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-12-005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.21665,
+          41.206273
+        ]
+      },
+      "properties": {
+        "id": "OW-12-005",
+        "district": "12",
+        "address": "Сергели-1, дом 30, навес у торца со стороны дома 24",
+        "category": "P1",
+        "observation": "Под навесом четыре поднятых и два опущенных парковочных ограничителя. Дальше у дома 24 две цепи между стойками по сторонам тропы. Проезд между рядами открыт. Одна площадка, минимум восемь устройств.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.216605%2C41.206200&panorama%5Bdirection%5D=58.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.216586%2C41.206245&panorama%5Bspan%5D=111.412415%2C60.000000&z=18",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.216605%2C41.206200&panorama%5Bdirection%5D=58.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.216586%2C41.206245&panorama%5Bspan%5D=111.412415%2C60.000000&z=18",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Янгихаётский",
+        "precision": "approximate",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "складные парковочные дуги",
+        "alternative": "В other учтены две цепи у дома 24 отдельно от дуг. Они закрывают секции навеса по сторонам тропы, возможна защита озеленения. Функция цепей unclear. Решение supported относится только к шести дугам.",
+        "priority": true,
+        "number": 18,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-12-006",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.21658,
+          41.20616
+        ]
+      },
+      "properties": {
+        "id": "OW-12-006",
+        "district": "12",
+        "address": "Сергели-1, стоянка у 16А и 36 напротив домов 30 и 24, западная сторона проезда",
+        "category": "P1",
+        "observation": "Минимум 26 ограничителей, 2 подняты и 23 сложены снаружи, 1 поднят во внутреннем ряду (I6). Треугольная конструкция I9 у калитки, вероятно, отдельная. Парковочная функция I9 и механизмы жёлтых пластин не подтверждены, в число 26 они не входят. Поперечные проезды открыты.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.216605%2C41.206200&panorama%5Bdirection%5D=212.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.216708%2C41.206081&panorama%5Bspan%5D=107.181085%2C60.000000&z=18",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.216605%2C41.206200&panorama%5Bdirection%5D=212.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.216708%2C41.206081&panorama%5Bspan%5D=107.181085%2C60.000000&z=18",
+        "pano_year": "2026",
+        "status": "observed",
+        "checked_at": "2026-12-19",
+        "district_name": "Янгихаётский",
+        "precision": "approximate",
+        "location_note": "",
+        "location_source": "",
+        "decision": "supported",
+        "device_type": "складные парковочные ограничители",
+        "alternative": "Возможна организованная стоянка. По направлениям I9 и I6, вероятно, разные конструкции. I9 может защищать проход к калитке, поэтому не учтён. Перила и жёлтые пластины без различимого механизма исключены.",
+        "priority": true,
+        "number": 19,
+        "land_status": "unverified",
+        "ngis_result": "number_not_returned",
+        "kind": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2797213,
+          41.3182606
+        ]
+      },
+      "properties": {
+        "address": "Ц-4, дом 1А, Кашгар, 4-й проезд Амира Темура",
+        "observation": "Обращение фельдшера 103, затем фото снятой стрелы. В 2026 году по панораме проекта стрела снова поперёк проезда. Другой въезд не проверен.",
+        "source_url": "https://t.me/myunusabad/5859",
+        "source_date": "2024-09-02",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.279681%2C41.318112&panorama%5Bdirection%5D=190%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.279741%2C41.318337&panorama%5Bspan%5D=56.107150%2C23.701239&z=19",
+        "pano_year": "2026",
+        "checked_at": "2026-12-19",
+        "precision": "approximate",
+        "location_note": "Примерное место на площадке или проезде по материалам проверки.",
+        "id": "OW-01-002",
+        "number": 20,
+        "kind": "gate",
+        "district": "01",
+        "district_name": "Юнусабадский",
+        "category": "P3",
+        "priority": false,
+        "status": "observed",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "no_contour",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-030",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2841694,
+          41.3615095
+        ]
+      },
+      "properties": {
+        "address": "2-й квартал, торец дома 23",
+        "observation": "У деревьев опущена стрела на стоянку. Основная дорога вне стрелы. Доступ к коммуникациям не проверен.",
+        "source_url": "https://t.me/myunusabad/12427",
+        "source_date": "2025-03-07",
+        "pano_url": "",
+        "pano_year": "",
+        "checked_at": "2026-12-19",
+        "precision": "address",
+        "location_note": "Адресный ориентир у дома. Точка установки не определена.",
+        "id": "OW-01-030",
+        "number": 21,
+        "kind": "gate",
+        "district": "01",
+        "district_name": "Юнусабадский",
+        "category": "P3",
+        "priority": false,
+        "status": "observed",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "uncertain",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-034",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2845413,
+          41.3690191
+        ]
+      },
+      "properties": {
+        "address": "8-й квартал, стоянка напротив дома 37, рядом с домом 36",
+        "observation": "Опущенная стрела у белой ограды. Несколько обращений о стоянках рядом учтены одной площадкой. Платежи не проверены. Соседние рамки 2024 года отдельно не прибавлены.",
+        "source_url": "https://t.me/myunusabad/32685",
+        "source_date": "2026-08-25",
+        "pano_url": "",
+        "pano_year": "",
+        "checked_at": "2026-12-19",
+        "precision": "address",
+        "location_note": "Адресный ориентир у дома. Точка установки не определена.",
+        "id": "OW-01-034",
+        "number": 22,
+        "kind": "gate",
+        "district": "01",
+        "district_name": "Юнусабадский",
+        "category": "P3",
+        "priority": false,
+        "status": "observed",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "uncertain",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": "У меток №8 и №22 общий адрес. Рамки на парковке и шлагбаум на въезде показаны отдельно."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-02-002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.29072,
+          41.310622
+        ]
+      },
+      "properties": {
+        "address": "Ц-1, дом 40",
+        "observation": "Сообщалось о шлагбауме и других препятствиях для экстренных служб. Хокимият обещал устранить проблему.",
+        "source_url": "https://t.me/Hokimiyat_MirzoUlugbek/40343",
+        "source_date": "2024-04-30",
+        "pano_url": "",
+        "pano_year": "",
+        "checked_at": "2026-12-19",
+        "precision": "address",
+        "location_note": "Адресный ориентир у дома. Точка установки не определена.",
+        "id": "OW-02-002",
+        "number": 23,
+        "kind": "gate",
+        "district": "02",
+        "district_name": "Мирзо-Улугбекский",
+        "category": "P3",
+        "priority": false,
+        "status": "reported",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "uncertain",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-02-014",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.37095,
+          41.335526
+        ]
+      },
+      "properties": {
+        "address": "Карасу-1, дом 14",
+        "observation": "Жалобы 24 октября и 13 ноября 2024 года. На кадрах опущенная стрела, на втором видна скорая. Снятие между публикациями не подтверждено.",
+        "source_url": "https://t.me/POLICE_UZ/17196",
+        "source_date": "2024-10-24",
+        "pano_url": "",
+        "pano_year": "",
+        "checked_at": "2026-12-19",
+        "precision": "address",
+        "location_note": "Адресный ориентир у дома. Точка установки не определена.",
+        "id": "OW-02-014",
+        "number": 24,
+        "kind": "gate",
+        "district": "02",
+        "district_name": "Мирзо-Улугбекский",
+        "category": "P3",
+        "priority": false,
+        "status": "reported",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "uncertain",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-04-010",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2545199,
+          41.3262738
+        ]
+      },
+      "properties": {
+        "address": "Массив Жангох, у дома 13",
+        "observation": "В обращении говорится о преграде перед скорой помощью. В кадре видны медмашина и опущенная стрела. Длительность ожидания и исход вызова не установлены.",
+        "source_url": "https://t.me/POLICE_UZ/26006",
+        "source_date": "2025-07-12",
+        "pano_url": "",
+        "pano_year": "",
+        "checked_at": "2026-12-20",
+        "precision": "address",
+        "location_note": "Центр здания №13 в Жангохе. У дома несколько строений с тем же номером, положение стрелы неизвестно.",
+        "id": "OW-04-010",
+        "number": 25,
+        "kind": "gate",
+        "district": "04",
+        "district_name": "Шайхантахурский",
+        "category": "P3",
+        "priority": false,
+        "status": "reported",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "reference_only",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": "Дом 13 совпадает с обращением и OSM. Есть несколько строений с таким номером. Положение стрелы неизвестно."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-05-001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2667,
+          41.2995
+        ]
+      },
+      "properties": {
+        "address": "Мирабад, между домами 8 и 6, въезд с Тафаккур",
+        "observation": "Опущенная белая стрела с красной разметкой от тумбы у знака до опоры у противоположного бордюра. Прямого проезда для машины при опущенной стреле не видно.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.266685%2C41.299450&panorama%5Bdirection%5D=354.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.266685%2C41.299450&panorama%5Bspan%5D=111.412415%2C60.000000&z=19",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.266685%2C41.299450&panorama%5Bdirection%5D=354.000000%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.266685%2C41.299450&panorama%5Bspan%5D=111.412415%2C60.000000&z=19",
+        "pano_year": "2026",
+        "checked_at": "2026-12-19",
+        "precision": "approximate",
+        "location_note": "Примерное место на площадке или проезде по материалам проверки.",
+        "id": "OW-05-001",
+        "number": 26,
+        "kind": "gate",
+        "district": "05",
+        "district_name": "Яккасарайский",
+        "category": "P3",
+        "priority": false,
+        "status": "observed",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "no_contour",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-05-017",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2574733,
+          41.2938415
+        ]
+      },
+      "properties": {
+        "address": "Юсуфа Хос Хожиба, дом 75А, выезд из двора",
+        "observation": "По публикации со слов семьи, машина такси не могла выехать через закрытый шлагбаум со второй стороны двора. ГУВД сообщило о проверке конфликта 19 октября. Законность установки и собственник устройства в ответе не установлены.",
+        "source_url": "https://t.me/Tashkent_Land/61250",
+        "source_date": "2025-10-21",
+        "pano_url": "",
+        "pano_year": "",
+        "checked_at": "2026-12-20",
+        "precision": "address",
+        "location_note": "Здание 75А с указанием улицы Юсуфа Хос Хожиба в OSM. Рядом есть и другая метка 75А без улицы. Требуется сверка выезда.",
+        "id": "OW-05-017",
+        "number": 27,
+        "kind": "gate",
+        "district": "05",
+        "district_name": "Яккасарайский",
+        "category": "P3",
+        "priority": false,
+        "status": "reported",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "reference_only",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": "Адрес 75А с названием улицы найден в OSM. ГУВД сообщило о проверке конфликта. Выезд и статус шлагбаума требуют уточнения."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-10-003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2743737,
+          41.3050524
+        ]
+      },
+      "properties": {
+        "address": "Чимкентская, въезд между домом 21 и Тараса Шевченко, 8",
+        "observation": "За знаком жилой зоны и переходом опущена стрела поперёк полосы. Свободной полосы рядом не видно. Доступ пешеходов сбоку.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.274325%2C41.304917&panorama%5Bdirection%5D=13.613406%2C-5.269533&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.274347%2C41.304916&panorama%5Bspan%5D=86.961599%2C40.951676&z=19",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.274325%2C41.304917&panorama%5Bdirection%5D=13.613406%2C-5.269533&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.274347%2C41.304916&panorama%5Bspan%5D=86.961599%2C40.951676&z=19",
+        "pano_year": "2026",
+        "checked_at": "2026-12-19",
+        "precision": "approximate",
+        "location_note": "Примерное место на площадке или проезде по материалам проверки.",
+        "id": "OW-10-003",
+        "number": 28,
+        "kind": "gate",
+        "district": "10",
+        "district_name": "Мирабадский",
+        "category": "P3",
+        "priority": false,
+        "status": "observed",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "no_contour",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-10-004",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2748232,
+          41.3061179
+        ]
+      },
+      "properties": {
+        "address": "Тараса Шевченко, 6, въезд с улицы напротив министерства",
+        "observation": "У правой кромки въезда стойка с поднятой стрелой. В момент съёмки проезд открыт.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.274967%2C41.306140&panorama%5Bdirection%5D=255.861980%2C-5.049104&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.274976%2C41.306198&panorama%5Bspan%5D=83.605728%2C38.793165&z=19",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.274967%2C41.306140&panorama%5Bdirection%5D=255.861980%2C-5.049104&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.274976%2C41.306198&panorama%5Bspan%5D=83.605728%2C38.793165&z=19",
+        "pano_year": "2026",
+        "checked_at": "2026-12-19",
+        "precision": "approximate",
+        "location_note": "Примерное место на площадке или проезде по материалам проверки.",
+        "id": "OW-10-004",
+        "number": 29,
+        "kind": "gate",
+        "district": "10",
+        "district_name": "Мирабадский",
+        "category": "P3",
+        "priority": false,
+        "status": "observed",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "no_contour",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-10-009",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.3014212,
+          41.280824
+        ]
+      },
+      "properties": {
+        "address": "Янгизамон, въезд между домами Хамал 29/3 и 29/1",
+        "observation": "У будки опущена стрела на въезде во двор, справа вторая перед спуском. Свободной полосы рядом на кадре нет.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.301625%2C41.280670&panorama%5Bdirection%5D=336.046134%2C-2.934027&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.301583%2C41.280614&panorama%5Bspan%5D=89.381814%2C42.564259&z=16.36",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.301625%2C41.280670&panorama%5Bdirection%5D=336.046134%2C-2.934027&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.301583%2C41.280614&panorama%5Bspan%5D=89.381814%2C42.564259&z=16.36",
+        "pano_year": "2026",
+        "checked_at": "2026-12-19",
+        "precision": "approximate",
+        "location_note": "Примерное место на площадке или проезде по материалам проверки.",
+        "id": "OW-10-009",
+        "number": 30,
+        "kind": "gate",
+        "district": "10",
+        "district_name": "Мирабадский",
+        "category": "P3",
+        "priority": false,
+        "status": "observed",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "no_contour",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-024",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.300347,
+          41.366296
+        ]
+      },
+      "properties": {
+        "address": "13-й квартал · дома 53 и 65",
+        "observation": "По жалобе внутри двора шлагбаум и кабель. Метка автора глубже точки съёмки. Проезд внутри не виден.",
+        "source_url": "https://t.me/myunusabad/27646",
+        "source_date": "2026-04-13",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.300347%2C41.366296&panorama%5Bdirection%5D=309%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.300919%2C41.366032&panorama%5Bspan%5D=36.975289%2C15.000000&z=19",
+        "pano_year": "2026",
+        "checked_at": "2026-12-19",
+        "precision": "approximate",
+        "location_note": "Ориентир между домами. По обращению шлагбаум глубже во дворе, чем точка съёмки.",
+        "id": "OW-01-024",
+        "number": 31,
+        "kind": "gate",
+        "district": "01",
+        "district_name": "Юнусабадский",
+        "category": "P3",
+        "priority": false,
+        "status": "reported",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "uncertain",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-01-050",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.2768616,
+          41.3629413
+        ]
+      },
+      "properties": {
+        "address": "4-й квартал, между домами 69 и 87, у навесов",
+        "observation": "В осмотре проекта отмечена опущенная стрела на огороженную площадку. Наличие сквозного пути за ней не установлено.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?lang=ru&l=stv%2Csta&ll=69.276763%2C41.363028&z=19&panorama%5Bdirection%5D=88%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.276763%2C41.363028&panorama%5Bspan%5D=111.412415%2C60.000000",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?lang=ru&l=stv%2Csta&ll=69.276763%2C41.363028&z=19&panorama%5Bdirection%5D=88%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.276763%2C41.363028&panorama%5Bspan%5D=111.412415%2C60.000000",
+        "pano_year": "2026",
+        "checked_at": "2026-12-19",
+        "precision": "approximate",
+        "location_note": "Ориентир на въезде к площадке. Позиция самой стрелы не определена.",
+        "id": "OW-01-050",
+        "number": 32,
+        "kind": "gate",
+        "district": "01",
+        "district_name": "Юнусабадский",
+        "category": "P3",
+        "priority": false,
+        "status": "observed",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "uncertain",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-05-016",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.229754,
+          41.264344
+        ]
+      },
+      "properties": {
+        "address": "Шота Руставели, дом 136, въезд во двор новостройки",
+        "observation": "По рассказу сотрудника скорой, при выезде на вызов машина не смогла въехать во двор из-за шлагбаума. Будка охраны была пуста. Время ожидания и исход вызова не установлены.",
+        "source_url": "https://t.me/Tashkent_Land/78011",
+        "source_date": "2026-08-25",
+        "pano_url": "",
+        "pano_year": "",
+        "checked_at": "2026-12-20",
+        "precision": "address",
+        "location_note": "Дом 136 на ул. Шота Руставели. Конкретный въезд во двор не определён.",
+        "id": "OW-05-016",
+        "number": 33,
+        "kind": "gate",
+        "district": "05",
+        "district_name": "Яккасарайский",
+        "category": "P3",
+        "priority": false,
+        "status": "reported",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "reference_only",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": "Дом 136 совпадает по Яндекс Картам и сообщению. Конкретный въезд не установлен."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-06-003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.23393,
+          41.32967
+        ]
+      },
+      "properties": {
+        "address": "Примыкание ул. Чикишма (Chiqishma) к ул. Фароби",
+        "observation": "На панораме 2026 года на том же въезде вновь видна опущенная стрела. Справа у опоры стоит фургон, свободного проезда рядом не видно.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.234115%2C41.329866&panorama%5Bdirection%5D=203.316258%2C-2.658433&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.234020%2C41.329949&panorama%5Bspan%5D=54.180132%2C26.131003&z=19",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.234115%2C41.329866&panorama%5Bdirection%5D=203.316258%2C-2.658433&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.234020%2C41.329949&panorama%5Bspan%5D=54.180132%2C26.131003&z=19",
+        "pano_year": "2026",
+        "checked_at": "2026-12-19",
+        "precision": "approximate",
+        "location_note": "Примерное место на площадке или проезде по материалам проверки.",
+        "id": "OW-06-003",
+        "number": 34,
+        "kind": "gate",
+        "district": "06",
+        "district_name": "Алмазарский",
+        "category": "P3",
+        "priority": false,
+        "status": "observed",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "no_contour",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-06-007",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.22068,
+          41.3579
+        ]
+      },
+      "properties": {
+        "address": "Каракамыш 2/1, 1-й проезд Хасанова, у дома 24В и детской площадки",
+        "observation": "Между оградой детской площадки и зданием 24В видна поднятая белая стрела на красной стойке. На момент съёмки стрела не мешает въезду. Статус стоянки неизвестен.",
+        "source_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.220310%2C41.357979&panorama%5Bdirection%5D=286.959142%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.220857%2C41.357853&panorama%5Bspan%5D=103.676791%2C60.000000&z=19",
+        "source_date": "2026",
+        "pano_url": "https://yandex.uz/maps/10335/tashkent/?l=stv%2Csta&lang=ru&ll=69.220310%2C41.357979&panorama%5Bdirection%5D=286.959142%2C-3.062137&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=69.220857%2C41.357853&panorama%5Bspan%5D=103.676791%2C60.000000&z=19",
+        "pano_year": "2026",
+        "checked_at": "2026-12-19",
+        "precision": "approximate",
+        "location_note": "Примерное место на площадке или проезде по материалам проверки.",
+        "id": "OW-06-007",
+        "number": 35,
+        "kind": "gate",
+        "district": "06",
+        "district_name": "Алмазарский",
+        "category": "P3",
+        "priority": false,
+        "status": "observed",
+        "device_type": "Шлагбаум",
+        "land_status": "unverified",
+        "ngis_result": "no_contour",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OW-07-016",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.199993,
+          41.24002
+        ]
+      },
+      "properties": {
+        "address": "Джунарык (Junariq), выезд от многоэтажек со стороны клиники ShohMed",
+        "observation": "Жители сообщили Daryo о закрытом шлагбауме на альтернативном выезде, пока основной путь был разрыт. Есть сообщение о платном проезде с чужих слов. Режим доступа и нынешнее состояние неизвестны. Случай отнесён к району жителей, положение шлагбаума у границы районов требует уточнения.",
+        "source_url": "https://daryo.uz/2025/01/24/sergelidagi-mahalla-aholisiga-yol-kerak-yangihayot-hokimligi-ular-foydalanib-turgan-yagona-yolni-ham-buzib-tashladi-video/",
+        "source_date": "2025-01-24",
+        "pano_url": "",
+        "pano_year": "",
+        "checked_at": "2026-12-20",
+        "precision": "landmark",
+        "location_note": "Ориентир Shox Reabilitatsiya со стороны Джунарыка. В публикации указана клиника ShohMed. Совпадение названий, положение шлагбаума и административную границу нужно уточнить. Район указан по обращению жителей.",
+        "id": "OW-07-016",
+        "number": 36,
+        "kind": "gate",
+        "district": "07",
+        "district_name": "Сергелийский",
+        "category": "P3",
+        "priority": false,
+        "status": "unresolved",
+        "device_type": "Шлагбаум · ориентир",
+        "land_status": "unverified",
+        "ngis_result": "reference_only",
+        "decision": "needs_review",
+        "location_source": "",
+        "alternative": "Место не подтверждено. Метка показывает предполагаемый ориентир у клиники."
+      }
+    }
+  ]
+}

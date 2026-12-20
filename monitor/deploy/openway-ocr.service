@@ -1,0 +1,35 @@
+[Unit]
+Description=OpenWay image text extraction
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+[Service]
+Type=simple
+WorkingDirectory=/opt/openway-monitor
+User=openway
+Group=openway
+UMask=0077
+ExecCondition=/opt/openway-monitor/go-live
+ExecStart=/opt/openway-monitor/venv/bin/python -uB ocr.py
+Restart=always
+RestartSec=45s
+TimeoutStopSec=25s
+Environment=OMP_THREAD_LIMIT=1
+MemoryMax=650M
+CPUQuota=100%
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateDevices=true
+ReadWritePaths=/var/lib/openway-monitor
+NoNewPrivileges=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+ProtectKernelModules=yes
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_UNIX
+InaccessiblePaths=/etc/openway
+PrivateNetwork=yes
+CapabilityBoundingSet=
+[Install]
+WantedBy=multi-user.target

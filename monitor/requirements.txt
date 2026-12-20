@@ -1,0 +1,4 @@
+Telethon>=1.40,<2
+shapely>=2,<3
+Pillow>=10,<14
+osmium>=4,<5

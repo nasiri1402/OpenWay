@@ -1,0 +1,240 @@
+[
+  {
+    "name": "bektemirhokimligi",
+    "kind": "channel",
+    "peer": 700000000,
+    "slot": 1,
+    "valid": true
+  },
+  {
+    "name": "bektemirmahallalari",
+    "kind": "channel",
+    "peer": 700000001,
+    "slot": 2,
+    "valid": true
+  },
+  {
+    "name": "bektoshkhatamov",
+    "kind": "channel",
+    "peer": 700000002,
+    "slot": 3,
+    "valid": true
+  },
+  {
+    "name": "chilonzor_tuman_hokimligi",
+    "kind": "channel",
+    "peer": 700000003,
+    "slot": 4,
+    "valid": true
+  },
+  {
+    "name": "codd_tashkent",
+    "kind": "channel",
+    "peer": 700000004,
+    "slot": 1,
+    "valid": true
+  },
+  {
+    "name": "govorit_tashkent",
+    "kind": "channel",
+    "peer": 700000005,
+    "slot": 2,
+    "valid": true
+  },
+  {
+    "name": "hokimiyat_mirzoulugbek",
+    "kind": "channel",
+    "peer": 700000006,
+    "slot": 3,
+    "valid": true
+  },
+  {
+    "name": "iibbuz",
+    "kind": "channel",
+    "peer": 700000007,
+    "slot": 4,
+    "valid": true
+  },
+  {
+    "name": "kadastr_uzb",
+    "kind": "channel",
+    "peer": 700000008,
+    "slot": 1,
+    "valid": true
+  },
+  {
+    "name": "komoffuz",
+    "kind": "channel",
+    "peer": 700000009,
+    "slot": 2,
+    "valid": true
+  },
+  {
+    "name": "kusherbayevga_murojaat",
+    "kind": "channel",
+    "peer": 700000010,
+    "slot": 3,
+    "valid": true
+  },
+  {
+    "name": "militsiya_tv",
+    "kind": "channel",
+    "peer": 700000011,
+    "slot": 4,
+    "valid": true
+  },
+  {
+    "name": "mirobod_tuman_hokimligi",
+    "kind": "channel",
+    "peer": 700000012,
+    "slot": 1,
+    "valid": true
+  },
+  {
+    "name": "mirzo_ulugbek_hokimiyat",
+    "kind": "channel",
+    "peer": 700000013,
+    "slot": 2,
+    "valid": true
+  },
+  {
+    "name": "myunusabad",
+    "kind": "channel",
+    "peer": 700000014,
+    "slot": 3,
+    "valid": true
+  },
+  {
+    "name": "olmazorhokimligi",
+    "kind": "channel",
+    "peer": 700000015,
+    "slot": 4,
+    "valid": true
+  },
+  {
+    "name": "peshkom_talks",
+    "kind": "group",
+    "peer": 700000016,
+    "slot": 1,
+    "valid": true
+  },
+  {
+    "name": "police_uz",
+    "kind": "channel",
+    "peer": 700000017,
+    "slot": 2,
+    "valid": true
+  },
+  {
+    "name": "potrebitel_uz",
+    "kind": "channel",
+    "peer": 700000018,
+    "slot": 3,
+    "valid": true
+  },
+  {
+    "name": "poytaxt_uz",
+    "kind": "channel",
+    "peer": 700000019,
+    "slot": 4,
+    "valid": true
+  },
+  {
+    "name": "repostuz",
+    "kind": "channel",
+    "peer": 700000020,
+    "slot": 1,
+    "valid": true
+  },
+  {
+    "name": "sergeli_yangihayat",
+    "kind": "channel",
+    "peer": 700000021,
+    "slot": 2,
+    "valid": true
+  },
+  {
+    "name": "sergelihokimiyati",
+    "kind": "channel",
+    "peer": 700000022,
+    "slot": 3,
+    "valid": true
+  },
+  {
+    "name": "shayxontohur",
+    "kind": "channel",
+    "peer": 700000023,
+    "slot": 4,
+    "valid": true
+  },
+  {
+    "name": "tashkent_land",
+    "kind": "channel",
+    "peer": 700000024,
+    "slot": 1,
+    "valid": true
+  },
+  {
+    "name": "tashkentpeshkom",
+    "kind": "channel",
+    "peer": 700000025,
+    "slot": 2,
+    "valid": true
+  },
+  {
+    "name": "toshkentfvbb",
+    "kind": "channel",
+    "peer": 700000026,
+    "slot": 3,
+    "valid": true
+  },
+  {
+    "name": "ubdd_uz",
+    "kind": "channel",
+    "peer": 700000027,
+    "slot": 4,
+    "valid": true
+  },
+  {
+    "name": "uchtepahokimligi",
+    "kind": "channel",
+    "peer": 700000028,
+    "slot": 1,
+    "valid": true
+  },
+  {
+    "name": "vtchannel",
+    "kind": "channel",
+    "peer": 700000029,
+    "slot": 2,
+    "valid": true
+  },
+  {
+    "name": "yakkasaroy_hokimiyati",
+    "kind": "channel",
+    "peer": 700000030,
+    "slot": 3,
+    "valid": true
+  },
+  {
+    "name": "yangihayottumanihokimligi",
+    "kind": "channel",
+    "peer": 700000031,
+    "slot": 4,
+    "valid": true
+  },
+  {
+    "name": "yashnobod_hokimligi",
+    "kind": "channel",
+    "peer": 700000032,
+    "slot": 1,
+    "valid": true
+  },
+  {
+    "name": "yunusobodhokimiyati",
+    "kind": "channel",
+    "peer": 700000035,
+    "slot": 4,
+    "valid": true
+  }
+]
