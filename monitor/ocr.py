@@ -1,7 +1,7 @@
-"""Read text on public post images and video covers. Bounded local processing."""
+import subprocess
+import time
 
-import os, subprocess, time
-from core import db, classify, ts
+from core import classify, db
 
 
 def work(conn):
@@ -35,7 +35,7 @@ def work(conn):
                 """update posts set kind=?,action=?,urgent=?,snippet=?,digest=? where name=? and mid=? and kind=''""",
                 (kind, action, urgent, "[Текст на изображении] " + text, digest, *key),
             )
-    except Exception as e:
+    except Exception:
         status = "error"
     conn.execute("update posts set ocr=? where name=? and mid=?", (status, *key))
     conn.execute("delete from queue where name=? and mid=?", key)

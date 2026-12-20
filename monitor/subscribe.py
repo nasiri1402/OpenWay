@@ -1,9 +1,12 @@
-"""One-shot subscription. Use only after manually verifying the inventory."""
-
-import csv, asyncio, json, os, time
+import asyncio
+import csv
+import json
+import os
+import time
 from pathlib import Path
+
 from accounts import account
-from telethon import types, errors, functions
+from telethon import errors, functions, types
 
 data = Path("/var/lib/openway-monitor")
 if os.getenv("OW_ENABLE_SUBSCRIPTIONS") != "yes":

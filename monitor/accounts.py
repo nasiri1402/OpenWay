@@ -1,8 +1,13 @@
-import re, sqlite3, os, asyncio, logging
+import asyncio
+import logging
+import os
+import re
+import sqlite3
 from pathlib import Path
+
 from telethon import TelegramClient
-from telethon.sessions import MemorySession
 from telethon.crypto import AuthKey
+from telethon.sessions import MemorySession
 
 logging.getLogger("telethon").setLevel(logging.CRITICAL)
 root = Path(os.environ.get("OW_CREDENTIAL_DIR", "/etc/openway"))
@@ -26,6 +31,7 @@ def account(n, events=False):
         dc, addr, port, key = conn.execute(
             "SELECT dc_id,server_address,port,auth_key FROM sessions LIMIT 1"
         ).fetchone()
+    # В рабочую сессию Telegram ничего не записываем.
     sess = MemorySession()
     sess.set_dc(dc, addr, port)
     sess.auth_key = AuthKey(key)

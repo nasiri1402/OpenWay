@@ -1,7 +1,10 @@
-import asyncio, csv, json, sys
-from telethon import types, errors
-from accounts import account
+import asyncio
+import csv
+import json
 from pathlib import Path
+
+from accounts import account
+from telethon import errors, types
 
 data = Path("/var/lib/openway-monitor")
 

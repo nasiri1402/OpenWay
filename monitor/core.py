@@ -1,9 +1,14 @@
-"""OpenWay. Approved public peers only. Times are UTC epoch seconds."""
-
-from datetime import datetime, timedelta
-from zoneinfo import ZoneInfo
+import hashlib
+import json
+import math
+import os
+import re
+import sqlite3
+import time
+import unicodedata
+from datetime import datetime
 from pathlib import Path
-import os, sqlite3, re, json, time, hashlib, math, unicodedata
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 DATA = Path(os.getenv("OW_DATA", "/var/lib/openway-monitor"))
@@ -101,6 +106,7 @@ def position(s, geo=None):
 
 
 def nearby(lat, lon):
+    # У одного дома могут стоять разные преграды. Близость лишь повод проверить адрес.
     if not lat:
         return []
     return [
@@ -123,6 +129,7 @@ def stamp(t):
 
 
 def atomic(p, content, mode=0o600):
+    # Пока пишется новый слой, карта продолжает читать предыдущий файл.
     tmp = p.with_suffix(p.suffix + ".tmp")
     tmp.write_text(content, encoding="utf-8")
     tmp.chmod(mode)

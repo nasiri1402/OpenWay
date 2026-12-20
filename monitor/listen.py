@@ -1,10 +1,11 @@
-"""Receive approved public channel posts, reconcile history and public discussion."""
+import asyncio
+import random
+import re
 
-import asyncio, re, os, subprocess, random
-from telethon import types, events, errors
 from accounts import account
+from core import KNOWN, ROOT, START, TARGETS, classify, db, position, ts
 from locate import eligibility
-from core import START, db, ts, KNOWN, DATA, TARGETS, position, classify, ROOT
+from telethon import errors, events, types
 
 START_TS = int(START.timestamp())
 LOOKBACK = 3600 * 24 * 7
@@ -104,7 +105,7 @@ async def reconcile(client, conn, u, entity):
         cur = 0
     high = cur
     latest = 0
-    # The cursor is advanced only after the complete batch. Overlap catches edits and short interruptions.
+    # Повторно читаем последние 25 сообщений, чтобы заметить правки после обрыва связи.
     lower = max(START_TS, ts() - LOOKBACK)
     async for m in client.iter_messages(entity, limit=None, min_id=max(0, cur - 25)):
         high = max(m.id, high)
@@ -125,7 +126,7 @@ async def reconcile(client, conn, u, entity):
 
 
 async def media_queue(client, conn, peers):
-    # One thumbnail per item. No private attachments, no full videos or bulk gallery storage.
+    # Для видео читаем текст с обложки. Сам ролик не скачиваем.
     if not peers or conn.execute("select count(*) from queue").fetchone()[0] >= 120:
         return
     names = tuple(peers)
