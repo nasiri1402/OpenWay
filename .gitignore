@@ -21,3 +21,6 @@ monitor/telegram.csv
 monitor/houses.json
 monitor/baseline.json
 monitor/inventory.json
+*.land
+/monitor/tiles/
+/monitor/index/

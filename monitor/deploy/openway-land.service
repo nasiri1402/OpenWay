@@ -1,0 +1,28 @@
+[Unit]
+Description=Обновление границ участков NGIS для OpenWay
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=openway-land
+Group=openway-land
+WorkingDirectory=/opt/openway-land
+ExecStart=/opt/openway-land/env/bin/python -uB update_land.py
+UMask=0027
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+ProtectKernelModules=yes
+ReadWritePaths=/var/lib/openway-land/index
+InaccessiblePaths=/etc/openway /var/lib/openway-monitor /var/lib/openway-delivery
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+TimeoutStartSec=45min
+MemoryMax=600M
+CPUQuota=80%
+Environment=OPENBLAS_NUM_THREADS=1
