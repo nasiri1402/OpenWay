@@ -8,14 +8,16 @@ from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 
 from PIL import Image, ImageDraw, ImageFont
+from shapely.geometry import GeometryCollection, box
 from telethon.tl.types import PeerChannel
 
 # При импорте core выбирает пути к базе и журналу. Сразу направляем их во временную папку.
 sandbox = TemporaryDirectory()
-os.environ["OW_DATA"] = os.environ["OW_EXPORT"] = sandbox.name
+os.environ["OW_LAND"] = os.environ["OW_DATA"] = os.environ["OW_EXPORT"] = sandbox.name
 
 import core
 import daily
+import land
 import listen
 import locate
 import publish
@@ -128,6 +130,16 @@ print(
     "OK: reporting window, privacy, edits, duplicates, albums, queue, triage, coordinates, language checks"
 )
 
+
+def set_tile(lat, lon, inside=False, age=1):
+    a, b = land.project(lon, lat)
+    x, y = int(a), int(b)
+    px, py = (a - x) * land.EXTENT, (b - y) * land.EXTENT
+    poly = box(px - 20, py - 20, px + 20, py + 20) if inside else box(5, 5, 50, 50)
+    land.save(land.CACHE, x, y, GeometryCollection([poly]), core.ts() - age)
+    return land.CACHE / land.filename(x, y)
+
+
 assert locate.address("Юнусабад, 13-й квартал, дом 35")[3] == 100772773
 assert not locate.address("Юнусабад, 13-й квартал, дома 35 и 47")
 assert not locate.address("Чиланзар, дом 7")
@@ -171,6 +183,20 @@ for i, caption in [
     push(u, i, caption)
     c.execute("update posts set media='photo' where mid=?", (i,))
 assert not core.nearby(41.31001, 69.24527)
+a, b = 41.31001, 69.24527
+assert land.check(a, b)[0] == "missing"
+assert publish.publish(c, core.ts()) == 0
+path = set_tile(a, b, True)
+assert land.check(a, b)[0] == "hit"
+assert publish.publish(c, core.ts()) == 0
+path.write_bytes(b"bad")
+assert land.check(a, b)[0] == "error"
+assert publish.publish(c, core.ts()) == 0
+set_tile(a, b, False, land.LIFETIME + 10)
+assert land.check(a, b)[0] == "stale"
+assert publish.publish(c, core.ts()) == 0
+set_tile(a, b)
+assert land.check(a, b)[0] == "clear", land.check(a, b)
 assert publish.publish(c, core.ts()) == 1
 assert publish.publish(c, core.ts()) == 0
 out = json.loads((Path(sandbox.name) / "new.geojson").read_text())
@@ -181,6 +207,9 @@ assert (
     and f["properties"]["kind"] == "gate"
     and f["properties"]["status"] == "unresolved"
 )
+assert f["properties"]["ngis_result"] == "no_contour"
+assert f["properties"]["land_status"] == "unverified"
+assert "Права на землю не проверены" in f["properties"]["observation"]
 assert f["properties"]["source_url"] == "https://t.me/myunusabad/20"
 assert "41.31001" not in json.dumps(out) and "поставили" not in json.dumps(
     out, ensure_ascii=False
@@ -219,6 +248,12 @@ push(u, 55, "В нашем дворе установили шлагбаум. Ч�
 c.execute("update posts set media='video' where mid=55")
 assert c.execute("select tag from signals").fetchone()[0] == "building"
 daily.main()
+assert "Новых точек опубликовано — 0" in outlog.read_text()
+assert "Нет данных NGIS" in outlog.read_text()
+lat, lon = c.execute("SELECT lat,lon FROM posts WHERE mid=55").fetchone()
+set_tile(lat, lon)
+daily.main()
+assert "Контур в точке поиска не найден" in outlog.read_text()
 assert "Новых точек опубликовано — 1" in outlog.read_text()
 assert json.loads(payload.read_text())["features"][0]["properties"][
     "location_source"

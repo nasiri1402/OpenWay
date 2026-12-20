@@ -5,6 +5,7 @@ import re
 from datetime import datetime
 from pathlib import Path
 
+import land
 from core import BASE, START, TARGETS, TZ, atomic, nearby, ts
 from locate import NAMES, district
 
@@ -12,6 +13,7 @@ DIRECTORY = Path(os.getenv("OW_EXPORT", "/var/lib/openway-delivery"))
 
 
 def sync(c, end):
+    land.init(c)
     rows = c.execute(
         """SELECT p.*,s.tag,s.addr,s.way,src.health,src.checked,src.member
         FROM posts p LEFT JOIN signals s USING(name,mid)
@@ -93,6 +95,10 @@ def sync(c, end):
         building = r["tag"] == "building"
         if building and (not r["way"] or not r["addr"]):
             continue
+        verdict, layer_date = land.review(c, end, r)
+        if verdict != "clear":
+            continue
+        snapshot = datetime.fromtimestamp(layer_date, TZ).strftime("%d.%m.%Y")
         number += 1
         key = f"OW-L-{number:04}"
         props = dict(
@@ -118,10 +124,10 @@ def sync(c, end):
                 if gate
                 else "об ограничителе парковочного места."
             )
-            + " Наличие и состояние конструкции требуют проверки.",
+            + f" По данным NGIS на {snapshot} контур участка в точке поиска не найден. Права на землю не проверены.",
             alternative="Метка относится к "
             + ("дому из сообщения." if building else "ориентиру из сообщения.")
-            + " Статус земли и разрешение на установку неизвестны.",
+            + " Наличие конструкции и разрешение на установку требуют проверки.",
             location_note=(
                 "Центр дома по OpenStreetMap. Точное место конструкции неизвестно."
                 if building
@@ -136,6 +142,8 @@ def sync(c, end):
             decision="needs_review",
             priority=False,
             land_status="unverified",
+            ngis_result="no_contour",
+            ngis_layer_date=datetime.fromtimestamp(layer_date, TZ).date().isoformat(),
             pano_url="",
             pano_year="",
             checked_at=datetime.fromtimestamp(end, TZ).date().isoformat(),
